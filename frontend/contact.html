@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <!-- META -->
+  <link rel="icon" href="/assets/logo/icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/contact.js"></script>
+</head>
+<body>
+<!-- header -->
+<main id="main">
+<section class="page-intro"><div class="shell"><h1>Contact Us</h1><p>Tell us how we can help with a rental, a charge or your account.</p></div></section>
+<section class="shell section contact-layout" aria-label="Contact Lux Drive">
+  <aside class="contact-details"><h2>Lux Drive</h2><p data-business="location">Jaipur, Rajasthan, India</p>
+    <ul class="business-links"><li><a data-business="phone" hidden></a></li><li><a data-business="whatsapp" hidden>Message us on WhatsApp</a></li><li><a data-business="email" hidden></a></li>
+    <li><a data-business-map href="https://www.google.com/maps/search/?api=1&amp;query=Jaipur%2C+Rajasthan%2C+India">View location on Google Maps</a></li></ul>
+  </aside>
+  <form method="post" id="contact-form" class="card form-grid">
+    <label>Full Name<input name="name" autocomplete="name" minlength="2" maxlength="100" required></label>
+    <label>Email Address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+    <label>Phone Number<input name="phone" type="tel" autocomplete="tel" minlength="7" maxlength="24" required></label>
+    <label>Subject<input name="subject" minlength="2" maxlength="150" required></label>
+    <label class="wide">Message<textarea name="message" rows="6" minlength="10" maxlength="2000" required></textarea></label>
+    <div class="wide"><div id="google-captcha" hidden></div><div id="local-captcha" class="captcha" hidden>
+      <label class="human-check"><input type="checkbox" id="human"> I’m not a robot</label>
+      <label id="challenge-label" hidden><span id="challenge-question"></span><input id="challenge-answer" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2"></label>
+    </div><p class="note" id="captcha-status" role="status"></p><button type="button" class="button outline" id="captcha-reload" hidden>Reload Security Check</button></div>
+    <div class="wide"><button type="submit" class="button dark" disabled>Send Message</button><p id="contact-status" role="status"></p></div>
+  </form>
+</section>
+</main>
+<!-- footer -->
+<!-- dialogs -->
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <!-- META -->
+  <link rel="icon" href="/assets/logo/icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/admin.js"></script>
+</head>
+<body>
+<!-- header -->
+<main id="main">
+<section class="page-intro"><div class="shell"><h1>Dashboard</h1><p>Manage the fleet, rental requests and Lux Drive website.</p></div></section>
+<section class="shell section admin-layout">
+  <nav id="admin-tools" aria-label="Admin tools"><button class="button outline" type="button" data-admin-tool="overview">Overview</button></nav>
+  <div><div class="admin-heading"><h2 id="admin-title">Overview</h2><button class="button dark" id="admin-add" type="button" hidden>Add record</button><a href="/api/admin/enquiries.csv" class="button outline" id="admin-export" hidden>Export CSV</a></div>
+  <p id="admin-status" role="status"></p><div id="admin-content"></div><div class="form-actions" id="admin-pagination" hidden><button class="button outline" id="admin-prev">Previous</button><button class="button outline" id="admin-next">Next</button></div></div>
+</section>
+<dialog class="modal" id="admin-editor" aria-labelledby="admin-edit-title"><div class="modal-top"><h2 id="admin-edit-title">Edit Record</h2><form method="dialog"><button class="button outline">Close</button></form></div><form id="admin-edit-form" class="form-grid"></form><p id="admin-edit-status" role="status"></p></dialog>
+</main>
+<!-- footer -->
+<!-- dialogs -->
+</body>
+</html>

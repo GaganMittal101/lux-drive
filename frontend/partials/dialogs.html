@@ -1,0 +1,17 @@
+<dialog id="city-dialog" class="modal" aria-labelledby="city-dialog-title">
+  <div class="modal-top"><h2 id="city-dialog-title">Find a City</h2><form method="dialog"><button type="submit" class="icon-button" aria-label="Close city search"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons/ui.svg#close"></use></svg></button></form></div>
+  <div class="city-search-row"><label>Search Rajasthan cities<input type="search" id="city-query" placeholder="Type a city name"></label><button type="button" class="button quiet" id="city-clear">Clear</button></div>
+  <p id="city-status" class="note" role="status"></p>
+  <div id="city-options"></div>
+  <button type="button" id="clear-destination" class="button quiet" hidden>Remove destination</button>
+</dialog>
+<button id="assistant-open" type="button" class="assistant-launch" aria-haspopup="dialog"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons/ui.svg#chat"></use></svg><span>Rental Assistant</span></button>
+<dialog id="assistant-dialog" class="modal assistant-modal" aria-labelledby="assistant-title-heading">
+  <div class="modal-top"><h2 id="assistant-title-heading">Rental Assistant</h2><form method="dialog"><button type="submit" class="icon-button" aria-label="Close assistant"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons/ui.svg#close"></use></svg></button></form></div>
+  <p id="assistant-intro">Ask about vehicles, rates, deposits or rental terms.</p>
+  <div id="assistant-guest" hidden><p>Sign in to start a rental conversation.</p><a class="button dark" href="/login?next=assistant">Sign In</a></div>
+  <form id="assistant-welcome" hidden><label id="assistant-name-row">First name<input name="name" maxlength="32" required></label><label id="assistant-city-row" hidden>Pickup city<select name="city"></select></label><button class="button dark">Continue</button></form>
+  <ol id="assistant-log" aria-live="polite"></ol>
+  <form id="assistant-form" hidden><label>Your question<textarea name="question" rows="2" maxlength="600" required></textarea></label><div class="form-actions"><button class="button dark">Send question</button><button type="button" id="assistant-contact" class="button quiet">I’m ready to contact Lux Drive</button></div></form>
+  <p class="note" id="assistant-status" role="status"></p>
+</dialog>

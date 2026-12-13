@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <!-- META -->
+  <link rel="icon" href="/assets/logo/icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/enquiry.js"></script>
+</head>
+<body>
+<!-- header -->
+<main id="main">
+<section class="page-intro"><div class="shell"><h1>Request a Quote</h1><p>Share your details so Lux Drive can check the price and availability for your trip.</p></div></section>
+<section class="shell section enquiry-layout"><form method="post" id="enquiry-form" class="form-grid card">
+  <label>Full Name<input name="name" required maxlength="100" autocomplete="name"></label><label>Email Address<input name="email" type="email" readonly></label>
+  <label>Mobile Number<input name="phone" type="tel" required maxlength="24" autocomplete="tel"></label><label>Selected Vehicle<input name="vehicleName" readonly></label>
+  <label>Pickup City<select name="city" required></select></label><label>Destination<select name="destination"></select></label>
+  <label>Pickup Date (IST)<input name="date" type="date" required></label><label>Pickup Time (IST)<input name="time" type="time" required></label>
+  <label>Rental Duration<select name="duration"><option value="8">8 hours</option><option value="12">12 hours</option><option value="24" selected>24 hours</option><option value="days">Multiple days</option></select></label>
+  <label data-days hidden>Number of Days<input name="days" type="number" min="2" max="30" value="2"></label><label>Return (IST)<input name="returnTime" readonly></label>
+  <label class="wide">Additional Requirements<textarea name="requirements" rows="4" maxlength="1500"></textarea></label>
+  <div class="wide"><button class="button dark" type="submit" disabled>Send Enquiry</button><p id="enquiry-status" role="status"></p></div>
+</form><section id="enquiry-receipt" class="card" hidden><h2 tabindex="-1">Enquiry Received</h2><p></p><a class="button outline" href="/profile">View Your Enquiries</a></section></section>
+</main>
+<!-- footer -->
+<!-- dialogs -->
+</body>
+</html>

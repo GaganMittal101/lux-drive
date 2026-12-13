@@ -1,0 +1,24 @@
+{
+  "name": "lux-drive",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env backend/server.js",
+    "dev": "node --env-file-if-exists=.env --watch backend/server.js",
+    "admin": "node --env-file-if-exists=.env backend/services/setup-admin.js",
+    "check": "node backend/config/check.js",
+    "mail:verify": "node --env-file-if-exists=.env backend/services/verify-mail.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "mysql2": "^3.14.0",
+    "nodemailer": "10.6.6",
+    "qrcode": "^1.5.4"
+  }
+}

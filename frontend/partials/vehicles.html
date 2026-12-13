@@ -1,0 +1,16 @@
+<section class="shell section" id="browse-vehicles" aria-labelledby="fleet-title">
+  <div class="section-head with-action">
+    <div><h2 id="fleet-title" tabindex="-1">Browse Vehicle Types</h2><p id="fleet-intro">Compare models and request a quote for the one that fits your trip.</p></div>
+    <a class="button outline" href="/vehicles" data-full-fleet hidden>View the Full Fleet</a>
+  </div>
+  <form id="fleet-filters" class="fleet-filters" aria-label="Filter vehicles">
+    <label>Category<select name="category"><option value="">All Vehicles</option><option value="car">Self-Drive Cars</option><option value="scooter">Scooters</option><option value="motorcycle">Motorcycles</option><option value="cab">Chauffeur-Driven Cars</option></select></label>
+    <label>Transmission<select name="transmission"><option value="">Any</option><option value="manual">Manual</option><option value="automatic">Automatic</option></select></label>
+    <label>Fuel<select name="fuel"><option value="">Any</option><option value="petrol">Petrol</option><option value="diesel">Diesel</option><option value="electric">Electric</option><option value="hybrid">Hybrid</option><option value="cng">CNG</option></select></label>
+    <label>Seats<select name="seats"><option value="">Any</option><option value="2">2+</option><option value="4">4+</option><option value="7">7+</option></select></label>
+    <label>Maximum Price <span id="price-unit">(₹ per trip)</span><input name="maxPrice" type="number" min="1" max="1000000" aria-describedby="price-unit" disabled></label>
+  </form>
+  <p id="fleet-status" class="note" role="status"></p>
+  <div id="fleet-results" class="fleet-grid" aria-busy="false"></div>
+  <button id="fleet-more" class="button outline" type="button" hidden>Load more vehicles</button>
+</section>

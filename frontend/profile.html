@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <!-- META -->
+  <link rel="icon" href="/assets/logo/icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/profile.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</head>
+<body>
+<!-- header -->
+<main id="main">
+<section class="page-intro"><div class="shell"><h1>Your Profile</h1><p>View your enquiries and any bookings the rental team has confirmed.</p></div></section><section class="shell section account-view"><p id="profile-summary" role="status"></p><div id="profile-history" class="history-list"></div><details><summary>Change password</summary><form method="post" class="auth-card" data-auth="password"><label>Current Password<input type="password" name="current" required></label><label>New Password<input type="password" name="password" minlength="12" required></label><label>Confirm Password<input type="password" name="confirmation" minlength="12" required></label><button type="submit" class="button dark">Save Password</button></form><p id="auth-status" role="status"></p></details></section>
+</main>
+<!-- footer -->
+<!-- dialogs -->
+</body>
+</html>

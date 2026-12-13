@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <!-- META -->
+  <link rel="icon" href="/assets/logo/icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</head>
+<body>
+<!-- header -->
+<main id="main">
+<section class="shell auth-layout"><div class="card auth-card"><h1>Admin Sign in</h1><form method="post" data-auth="admin-login"><label>Email Address<input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" maxlength="256" id="password" required></label>
+<div class="auth-options"><button class="button quiet" type="button" data-password-toggle="password">Show password</button><label class="inline-check"><input type="checkbox" name="remember"> Remember me</label></div><button class="button dark">Sign In</button></form><p class="form-status" id="auth-status" role="status"></p></div></section>
+</main>
+<!-- footer -->
+<!-- dialogs -->
+</body>
+</html>

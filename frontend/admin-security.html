@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <!-- META -->
+  <link rel="icon" href="/assets/logo/icon.png">
+  <link rel="stylesheet" href="/css/site.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</head>
+<body>
+<!-- header -->
+<main id="main">
+<section class="shell auth-layout">
+  <div class="card auth-card">
+    <h1>Account Security</h1>
+    <p id="mfa-instructions">Open your authenticator app and enter the current six-digit code for Lux Drive.</p>
+    <div class="mfa-enrollment" id="mfa-enrollment" hidden>
+      <ol class="mfa-steps">
+        <li>Open an authenticator app, such as Google Authenticator or Microsoft Authenticator.</li>
+        <li>Select <strong>Set Up Authenticator</strong> below. In the app, tap <strong>Add account</strong> and scan the QR code.</li>
+        <li>Enter the current six-digit code shown for Lux Drive.</li>
+      </ol>
+      <div id="mfa-setup-details" hidden>
+        <img id="mfa-qr" width="192" height="192" alt="Scan this QR code with your authenticator app">
+        <details>
+          <summary>Enter a setup key instead</summary>
+          <p class="note">Use this option if the website and authenticator are on the same phone. In the app, name the entry Lux Drive and choose <strong>Time-based</strong>. Keep this key private.</p>
+          <code id="mfa-key" class="mfa-key"></code>
+        </details>
+      </div>
+      <button id="mfa-setup" class="button outline" type="button">Set Up Authenticator</button>
+    </div>
+    <form id="mfa-verify" method="post" data-auth="mfa/verify" hidden>
+      <label>Six-digit Authenticator Code<input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required></label>
+      <button class="button dark">Verify Access</button>
+    </form>
+    <p class="form-status" id="auth-status" role="status"></p>
+  </div>
+</section>
+</main>
+<!-- footer -->
+<!-- dialogs -->
+</body>
+</html>
